@@ -1,4 +1,4 @@
-print("new Hello Github, World!")
+print("new Hello Github")
 print("nuevos cambios")
 x =10
 y=20
